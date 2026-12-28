@@ -232,3 +232,4 @@ a.faixa__v:hover{color:var(--vermf)}
 @media (max-width:900px){.tem__cab{grid-template-columns:1fr}.tem__g{grid-template-columns:1fr 1fr}.tem__i:nth-child(2){border-right:0}.tem__i:nth-child(3){padding-left:0}.tem__i:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}}
 @media (max-width:560px){.tem__g{grid-template-columns:1fr}.tem__i,.tem__i+.tem__i{padding:22px 0 18px;border-right:0}.tem__i+.tem__i{border-top:1px solid rgba(255,255,255,.22)}}
 @media (prefers-reduced-motion:reduce){.js .tem__i{opacity:1!important;transform:none!important}}
+.p{padding-top:.24em;margin-top:-.24em}
